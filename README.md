@@ -50,7 +50,7 @@ Filler detection includes both single-word and multi-word phrases, with contextu
 
 The overall confidence score is computed using a weighted formula:
 
-Confidence =
+Confidence Score =
 0.4 × Eye Score
 + 0.25 × WPM Score
 + 0.2 × Filler Score
@@ -82,14 +82,14 @@ Backend:
 
 ## Tech Stack
 
-- Python
 - FastAPI
-- Web Speech API
-- MediaPipe
-- OpenCV
-- NumPy
-- JavaScript
 - HTML / CSS
+- JavaScript
+- MediaPipe
+- NumPy
+- OpenCV
+- Python
+- Web Speech API
 
 ---
 
@@ -117,7 +117,7 @@ Allow webcam and microphone access when prompted.
 - Historical session tracking
 - Confidence trend visualization
 - Cloud deployment
-- PDF session report export
+- Session report PDF file export
 
 ---
 
